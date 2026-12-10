@@ -5,7 +5,7 @@ class Solution {
 
         Queue<int[]> q = new LinkedList<>();
 
-        // Add all 0 cells to the queue
+        
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < m; j++) {
                 if (mat[i][j] == 0) {
